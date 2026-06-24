@@ -1,0 +1,77 @@
+/* ===== BODY ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+/* ===== JUDUL ===== */
+h1 {
+    text-align: center;
+}
+
+/* ===== CARD ===== */
+.card {
+    background: #fff;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* ===== INPUT & BUTTON ===== */
+input, button {
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* ===== WRAPPER TABEL (RESPONSIF) ===== */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 10px;
+}
+
+/* ===== TABEL SAW ===== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 700px; /* penting biar tidak ketarik kecil */
+    font-size: 13px;
+}
+
+/* BORDER TABEL */
+table th,
+table td {
+    border: 1px solid #ddd;
+    padding: 6px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* HEADER */
+table th {
+    background-color: #f2f2f2;
+}
+
+/* HOVER */
+table tr:hover {
+    background-color: #f9f9f9;
+}
+
+#logo{
+    width: 250px;
+    
+}
